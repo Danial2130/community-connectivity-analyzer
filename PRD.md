@@ -319,18 +319,18 @@ Cytoscape.js hanya digunakan untuk visualisasi dan interaksi tampilan graf.
 
 Produk dinyatakan memenuhi kebutuhan versi pertama apabila:
 
-- [ ] Aplikasi dapat dijalankan melalui browser.
-- [ ] Pengguna dapat menambahkan dan menghapus anggota.
-- [ ] Pengguna dapat menambahkan dan menghapus relasi.
-- [ ] Sistem menolak relasi yang tidak valid.
-- [ ] Sample data dapat dimuat.
-- [ ] Degree setiap anggota dihitung dengan benar.
-- [ ] Anggota dengan degree 0 dapat diidentifikasi.
-- [ ] Connected Components dihitung dengan benar.
-- [ ] BFS dapat menemukan jalur terpendek.
-- [ ] Sistem dapat mendeteksi jika tidak terdapat jalur.
-- [ ] Graf dapat divisualisasikan menggunakan Cytoscape.js.
-- [ ] Data sementara dapat dipertahankan melalui localStorage.
+- [x] Aplikasi dapat dijalankan melalui browser.
+- [x] Pengguna dapat menambahkan dan menghapus anggota.
+- [x] Pengguna dapat menambahkan dan menghapus relasi.
+- [x] Sistem menolak relasi yang tidak valid.
+- [x] Sample data dapat dimuat.
+- [x] Degree setiap anggota dihitung dengan benar.
+- [x] Anggota dengan degree 0 dapat diidentifikasi.
+- [x] Connected Components dihitung dengan benar.
+- [x] BFS dapat menemukan jalur terpendek.
+- [x] Sistem dapat mendeteksi jika tidak terdapat jalur.
+- [x] Graf dapat divisualisasikan menggunakan Cytoscape.js.
+- [x] Data sementara dapat dipertahankan melalui localStorage.
 - [ ] Aplikasi dapat dijalankan pada lingkungan hosting yang mendukung Flask.
 
 ---

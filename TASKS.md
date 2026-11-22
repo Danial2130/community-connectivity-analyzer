@@ -53,14 +53,14 @@
 
 ### Tasks
 
-- [ ] Membuat layout halaman utama.
-- [ ] Membuat header aplikasi.
-- [ ] Membuat area visualisasi graf.
-- [ ] Membuat bagian manajemen anggota.
-- [ ] Membuat bagian manajemen relasi.
-- [ ] Membuat area hasil analisis.
-- [ ] Membuat bagian pencarian shortest path.
-- [ ] Membuat layout responsif untuk desktop dan mobile.
+- [x] Membuat layout halaman utama.
+- [x] Membuat header aplikasi.
+- [x] Membuat area visualisasi graf.
+- [x] Membuat bagian manajemen anggota.
+- [x] Membuat bagian manajemen relasi.
+- [x] Membuat area hasil analisis.
+- [x] Membuat bagian pencarian shortest path.
+- [x] Membuat layout responsif untuk desktop dan mobile.
 
 ### Acceptance Criteria
 
@@ -77,18 +77,18 @@
 
 ### Tasks
 
-- [ ] Membuat struktur data vertices dan edges.
-- [ ] Membuat fitur tambah anggota.
-- [ ] Membuat fitur hapus anggota.
-- [ ] Membuat fitur tambah relasi.
-- [ ] Membuat fitur hapus relasi.
-- [ ] Membuat validasi anggota duplikat.
-- [ ] Membuat validasi relasi duplikat.
-- [ ] Mencegah self-loop.
-- [ ] Memastikan penghapusan anggota turut menghapus relasi terkait.
-- [ ] Membuat fitur reset graph.
-- [ ] Membuat fitur load sample data.
-- [ ] Menyimpan dan memuat data menggunakan localStorage.
+- [x] Membuat struktur data vertices dan edges.
+- [x] Membuat fitur tambah anggota.
+- [x] Membuat fitur hapus anggota.
+- [x] Membuat fitur tambah relasi.
+- [x] Membuat fitur hapus relasi.
+- [x] Membuat validasi anggota duplikat.
+- [x] Membuat validasi relasi duplikat.
+- [x] Mencegah self-loop.
+- [x] Memastikan penghapusan anggota turut menghapus relasi terkait.
+- [x] Membuat fitur reset graph.
+- [x] Membuat fitur load sample data.
+- [x] Menyimpan dan memuat data menggunakan localStorage.
 
 ### Acceptance Criteria
 
@@ -107,17 +107,17 @@
 
 ### Tasks
 
-- [ ] Membuat modul graph/algorithms.py.
-- [ ] Membuat fungsi konversi edges menjadi adjacency list.
-- [ ] Mengimplementasikan perhitungan Degree.
-- [ ] Mengimplementasikan DFS.
-- [ ] Mengimplementasikan Connected Components menggunakan DFS.
-- [ ] Mengimplementasikan BFS.
-- [ ] Mengimplementasikan rekonstruksi shortest path.
-- [ ] Menangani graf kosong.
-- [ ] Menangani simpul terisolasi.
-- [ ] Menangani simpul awal dan tujuan yang sama.
-- [ ] Menangani dua simpul yang tidak terhubung.
+- [x] Membuat modul graph/algorithms.py.
+- [x] Membuat fungsi konversi edges menjadi adjacency list.
+- [x] Mengimplementasikan perhitungan Degree.
+- [x] Mengimplementasikan DFS.
+- [x] Mengimplementasikan Connected Components menggunakan DFS.
+- [x] Mengimplementasikan BFS.
+- [x] Mengimplementasikan rekonstruksi shortest path.
+- [x] Menangani graf kosong.
+- [x] Menangani simpul terisolasi.
+- [x] Menangani simpul awal dan tujuan yang sama.
+- [x] Menangani dua simpul yang tidak terhubung.
 
 ### Acceptance Criteria
 
@@ -322,10 +322,10 @@ Proyek dianggap selesai apabila:
 
 - [ ] Seluruh milestone selesai.
 - [ ] Seluruh acceptance criteria terpenuhi.
-- [ ] Algoritma telah diuji.
-- [ ] Frontend dan backend terintegrasi.
-- [ ] Visualisasi berjalan.
-- [ ] Aplikasi dapat dijalankan secara lokal.
+- [x] Algoritma telah diuji.
+- [x] Frontend dan backend terintegrasi.
+- [x] Visualisasi berjalan.
+- [x] Aplikasi dapat dijalankan secara lokal.
 - [ ] Aplikasi siap di-hosting.
 - [ ] README.md tersedia.
 
